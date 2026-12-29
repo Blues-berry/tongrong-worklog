@@ -1,0 +1,47 @@
+[
+  {
+    "name": "解压小能手",
+    "file": "jieya_xiaonengshou.apk",
+    "sha256": "9953299bfdacb799638cda2fd8280d1f797fdbb39d6b4d1409f94e46c5ee107c"
+  },
+  {
+    "name": "美好食光",
+    "file": "meihao_shiguang.apk",
+    "sha256": "dc07d3c59909a4b362e1c4c32175bfd406ac4a2f030f747056c0dfb7578da1cd"
+  },
+  {
+    "name": "胡胡乐",
+    "file": "huhule.apk",
+    "sha256": "1876df36277a731f98a4446822f06d3411d1ffd1e1f6a8ff3b21fa2e3a28e0f6"
+  },
+  {
+    "name": "救了只鸭",
+    "file": "jiule_zhiya.apk",
+    "sha256": "500cdb17dabf5842722abc882a4ee5179f8b37e6d4a403ba7b521a0f43107d31"
+  },
+  {
+    "name": "疯狂找一找",
+    "file": "fengkuang_zhaoyizhao.apk",
+    "sha256": "79d74db0dcc0b7383142f26f012989e8dbcd05fa0683587ec85cbeb0cab6be18"
+  },
+  {
+    "name": "抓一只羊",
+    "file": "zhuayiyang.apk",
+    "sha256": "39c2158ed234f3689bbc09f92fec5ef0055e1528dd5a97fe3b56097717b0ded0"
+  },
+  {
+    "name": "爷爷的农院",
+    "file": "yeyede_nongyuan.apk",
+    "sha256": "3bedbc1b25e886b1fc4d2ca6ea76e7afd9061736113e38b2847116f9f8243cf4"
+  },
+  {
+    "name": "真香大饭店",
+    "file": "zhenxiang_dafandian.apk",
+    "sha256": "88ef0dcfc680d0af9e05cca77a11c37515a306ff1e36bc8ef9249fbc5d172252"
+  },
+  {
+    "name": "合个鸭子",
+    "file": "hege_yazi.apk",
+    "sha256": "e6e125921bfa355146587f6e9c41acdedf0ac58937b4b708a33eff6b3623eafd"
+  }
+]

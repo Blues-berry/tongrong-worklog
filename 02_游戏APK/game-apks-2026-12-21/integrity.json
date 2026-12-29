@@ -1,0 +1,65 @@
+[
+  {
+    "file": "fengkuang_zhaoyizhao.apk",
+    "size": 105116065,
+    "zip_ok": true,
+    "sha256": "79d74db0dcc0b7383142f26f012989e8dbcd05fa0683587ec85cbeb0cab6be18",
+    "entries": 4701
+  },
+  {
+    "file": "hege_yazi.apk",
+    "size": 138641164,
+    "zip_ok": true,
+    "sha256": "e6e125921bfa355146587f6e9c41acdedf0ac58937b4b708a33eff6b3623eafd",
+    "entries": 5504
+  },
+  {
+    "file": "huhule.apk",
+    "size": 111420259,
+    "zip_ok": true,
+    "sha256": "1876df36277a731f98a4446822f06d3411d1ffd1e1f6a8ff3b21fa2e3a28e0f6",
+    "entries": 5134
+  },
+  {
+    "file": "jieya_xiaonengshou.apk",
+    "size": 124599158,
+    "zip_ok": true,
+    "sha256": "9953299bfdacb799638cda2fd8280d1f797fdbb39d6b4d1409f94e46c5ee107c",
+    "entries": 10153
+  },
+  {
+    "file": "jiule_zhiya.apk",
+    "size": 122005865,
+    "zip_ok": true,
+    "sha256": "500cdb17dabf5842722abc882a4ee5179f8b37e6d4a403ba7b521a0f43107d31",
+    "entries": 6902
+  },
+  {
+    "file": "meihao_shiguang.apk",
+    "size": 108993739,
+    "zip_ok": true,
+    "sha256": "dc07d3c59909a4b362e1c4c32175bfd406ac4a2f030f747056c0dfb7578da1cd",
+    "entries": 6232
+  },
+  {
+    "file": "yeyede_nongyuan.apk",
+    "size": 118912040,
+    "zip_ok": true,
+    "sha256": "3bedbc1b25e886b1fc4d2ca6ea76e7afd9061736113e38b2847116f9f8243cf4",
+    "entries": 5420
+  },
+  {
+    "file": "zhenxiang_dafandian.apk",
+    "size": 86246390,
+    "zip_ok": true,
+    "sha256": "88ef0dcfc680d0af9e05cca77a11c37515a306ff1e36bc8ef9249fbc5d172252",
+    "entries": 6379
+  },
+  {
+    "file": "zhuayiyang.apk",
+    "size": 117500197,
+    "zip_ok": true,
+    "sha256": "39c2158ed234f3689bbc09f92fec5ef0055e1528dd5a97fe3b56097717b0ded0",
+    "entries": 5157
+  }
+]

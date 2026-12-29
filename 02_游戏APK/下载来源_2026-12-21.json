@@ -1,0 +1,65 @@
+﻿[
+  {
+    "name": "解压小能手",
+    "taskId": 18036,
+    "url": "https://toufang.shinet.cn/app/jyxns/kssxhjyxnsjh/kssxhjyxnsjh.apk",
+    "file": "jieya_xiaonengshou.apk",
+    "selection": "ks"
+  },
+  {
+    "name": "美好食光",
+    "taskId": 18288,
+    "url": "https://toufang.shinet.cn/app/mhsg2/kssxhmhsg2jh/kssxhmhsg2jh.apk",
+    "file": "meihao_shiguang.apk",
+    "selection": "ks"
+  },
+  {
+    "name": "胡胡乐",
+    "taskId": 18315,
+    "url": "https://toufang.shinet.cn/app/hhl/kssxhhhljh/kssxhhhljh.apk",
+    "file": "huhule.apk",
+    "selection": "ks"
+  },
+  {
+    "name": "救了只鸭",
+    "taskId": 18275,
+    "url": "https://toufang.shinet.cn/app/jlzy/kssxhjlzyjh/kssxhjlzyjh.apk",
+    "file": "jiule_zhiya.apk",
+    "selection": "ks"
+  },
+  {
+    "name": "疯狂找一找",
+    "taskId": 17967,
+    "url": "https://toufang.shinet.cn/app/fkzyz/kssxhfkzyzjh/kssxhfkzyzjh.apk",
+    "file": "fengkuang_zhaoyizhao.apk",
+    "selection": "ks"
+  },
+  {
+    "name": "抓一只羊",
+    "taskId": 17807,
+    "url": "https://toufang.shinet.cn/app/zyzy/kssxhzyzyjh/kssxhzyzyjh.apk",
+    "file": "zhuayiyang.apk",
+    "selection": "ks"
+  },
+  {
+    "name": "爷爷的农院",
+    "taskId": 17825,
+    "url": "https://toufang.shinet.cn/app/yydny/kssxhyydnyjh/kssxhyydnyjh.apk",
+    "file": "yeyede_nongyuan.apk",
+    "selection": "ks"
+  },
+  {
+    "name": "真香大饭店",
+    "taskId": 17216,
+    "url": "https://toufang.shinet.cn/app/zxdfd/team5shenhe/team5shenhe.apk",
+    "file": "zhenxiang_dafandian.apk",
+    "selection": "fallback"
+  },
+  {
+    "name": "合个鸭子",
+    "taskId": 17511,
+    "url": "https://toufang.shinet.cn/app/hgyz/kssxhhgyzjh/kssxhhgyzjh.apk",
+    "file": "hege_yazi.apk",
+    "selection": "ks"
+  }
+]

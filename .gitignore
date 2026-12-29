@@ -1,0 +1,16 @@
+# 本地模拟器镜像与运行日志（~18.7 GB）
+03_模拟器及脚本/runtime/
+*.err
+*.out
+*.log
+
+# 游戏 APK 安装包（~1.03 GB）
+*.apk
+02_游戏APK/待核验/
+
+# Python / 系统临时文件
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
